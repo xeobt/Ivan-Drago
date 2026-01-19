@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+</head>
+<body>
+    <input type="text" id="pole">
+    <input type="submit" value="sprawdz" onclick="sprawdz()">
+    <p id="wynik"></p>
+
+    <script>
+        
+        function sprawdz(){
+            let liczba = document.getElementById("pole").value;
+
+            let sila = liczba.trim();
+
+            if (sila=="")document.getElementById("wynik").innerHTML="Podaj wartość – bez tego nie ma walki.";
+
+            else if(isNaN(sila)) document.getElementById("wynik").innerHTML="To nie jest liczba."
+
+            else if (sila<30)document.getElementById("wynik").innerHTML="Za słaby cios – Rocky nawet tego nie poczuł.";
+
+            else if (sila>=30 && sila<=69)document.getElementById("wynik").innerHTML="Walka wyrównana – Drago nadal groźny.";
+
+            else if (sila>=70 && sila<=99)document.getElementById("wynik").innerHTML="Mocny cios – Drago ma przewagę.";
+
+            else document.getElementById("wynik").innerHTML="IF HE DIES, HE DIES – Drago wygrywa walkę.";
+
+
+        }
+    </script>
+</body>
+</html>
+
